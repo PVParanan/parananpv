@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @parananpv
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+Radio Wave Research
+Hardware/Software Development🔬
+SDR & Transceiver Specialist📡 (UV-21 & RTL-SDR)
+Linux & Windows User
+🇺🇸Republican Supporter🇺🇸
 
 <!---
 parananpv/parananpv is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
