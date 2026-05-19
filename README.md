@@ -1,4 +1,5 @@
-Radio Wave Research|Hardware/Software Development🔬
+Radio Wave Research 
+Hardware/Software Development🔬
 SDR & Transceiver Specialist📡(BF-888S, UV-21 & RTL-SDR)
 Linux&Windows User
 🇺🇸Republican Supporter🇺🇸
